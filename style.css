@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+    padding: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.box {
+    background: #1e1e1e;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+input, select, button {
+    padding: 8px;
+    margin-top: 5px;
+    width: 100%;
+}
+
+button {
+    background: #0a84ff;
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #0066cc;
+}
+
+#wifi {
+    color: red;
+}

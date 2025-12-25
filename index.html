@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DIGIT TOOL PRO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginBox">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p id="loginMsg"></p>
+</div>
+
+<div id="toolBox" class="hidden">
+
+    <h2>DIGIT TOOL PRO <span id="wifi">📡</span></h2>
+
+    <!-- API TOKEN -->
+    <div class="box">
+        <input type="text" id="token" placeholder="Paste Deriv API Token">
+        <button onclick="connectWS()">Connect</button>
+        <p id="status">Disconnected</p>
+    </div>
+
+    <!-- MARKET -->
+    <div class="box">
+        <label>Market</label>
+        <select id="market">
+            <option value="1HZ10V">Volatility 10 (1s)</option>
+            <option value="R_10">Volatility 10</option>
+            <option value="1HZ25V">Volatility 25 (1s)</option>
+            <option value="R_25">Volatility 25</option>
+            <option value="1HZ50V">Volatility 50 (1s)</option>
+            <option value="R_50">Volatility 50</option>
+            <option value="1HZ75V">Volatility 75 (1s)</option>
+            <option value="R_75">Volatility 75</option>
+            <option value="1HZ100V">Volatility 100 (1s)</option>
+            <option value="R_100">Volatility 100</option>
+        </select>
+    </div>
+
+    <!-- STRATEGY -->
+    <div class="box">
+        <label>Contract Type</label>
+        <select id="strategy">
+            <option value="even_odd">Even / Odd</option>
+            <option value="over_under">Over / Under</option>
+            <option value="rise_fall">Rise / Fall</option>
+            <option value="matches">Matches</option>
+        </select>
+    </div>
+
+    <!-- CONTROLS -->
+    <div class="box">
+        <button onclick="startAnalysis()">Start Analysis</button>
+        <button onclick="stopAnalysis()">Stop</button>
+        <button onclick="predict()">Predict</button>
+    </div>
+
+    <!-- LIVE DATA -->
+    <div class="box">
+        <h3>Live Market Data</h3>
+        <p>Price: <span id="price">---</span></p>
+        <p>Last Digit: <span id="digit">---</span></p>
+    </div>
+
+    <!-- PREDICTION -->
+    <div class="box">
+        <h3>Prediction</h3>
+        <p id="prediction">---</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
